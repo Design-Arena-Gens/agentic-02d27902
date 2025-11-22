@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light;
+  background-color: #f2ede4;
+  color: #1e1a12;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: inherit;
+  background: radial-gradient(circle at top, rgba(255, 198, 109, 0.4), transparent 65%),
+    radial-gradient(circle at bottom, rgba(132, 190, 160, 0.35), transparent 60%);
+}
